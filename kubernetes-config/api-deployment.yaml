@@ -17,7 +17,7 @@ template:
  ver: v1.0
  spec:
  containers:
- - image: kristine.cheng12/events-api:v1.0
+ - image: kristine-cheng12/events-api:v1.0
  name: events-api
  ports:
  - containerPort: 8082
